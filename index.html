@@ -155,15 +155,17 @@ header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-c
 .work{position:relative;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform 220ms var(--ease-out),border-color 200ms ease;-webkit-tap-highlight-color:transparent}
 .work::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 24px 50px -24px rgba(0,224,95,.45);opacity:0;transition:opacity 220ms ease;pointer-events:none}
 .work:active{transform:scale(.98)}
-.work .thumb{position:relative;height:216px;margin:10px 10px 0;border-radius:14px;background:radial-gradient(90% 80% at 50% 100%,rgba(0,224,95,.14),transparent 70%),linear-gradient(180deg,#121a30,#0e1528)}
-.work .frame{position:absolute;left:16px;right:16px;top:14px;bottom:62px;border-radius:9px;overflow:hidden;background:#0b0f1a;border:1px solid #2a3760;box-shadow:0 14px 28px -14px rgba(0,0,0,.7);transform:perspective(800px) rotateX(9deg);transform-origin:50% 100%;transition:transform 320ms var(--ease-out)}
+.work .thumb{position:relative;height:auto;aspect-ratio:4/3;margin:10px 10px 0;border-radius:14px;background:radial-gradient(90% 80% at 50% 100%,rgba(0,224,95,.14),transparent 70%),linear-gradient(180deg,#121a30,#0e1528)}
+.work .frame{position:absolute;left:16px;right:16px;top:14px;bottom:28%;border-radius:9px;overflow:hidden;background:#0b0f1a;border:1px solid #2a3760;box-shadow:0 14px 28px -14px rgba(0,0,0,.7);transform:perspective(800px) rotateX(9deg);transform-origin:50% 100%;transition:transform 320ms var(--ease-out)}
 .work .frame i{position:absolute;inset:0 0 auto;height:14px;z-index:1;background:#1a2440;border-bottom:1px solid #2a3760}
 .work .frame i::before{content:"";position:absolute;left:7px;top:4.5px;width:5px;height:5px;border-radius:50%;background:#ff5f57;box-shadow:8px 0 0 #febc2e,16px 0 0 #28c840}
 .work .shot{position:absolute;inset:14px 0 0;width:100%;height:calc(100% - 14px);object-fit:cover;object-position:top center;filter:brightness(.72) saturate(.9);transition:filter 300ms ease}
 .work .pop{position:absolute;left:50%;bottom:2px;z-index:2;width:auto;height:var(--h,150px);max-width:88%;object-fit:contain;object-position:center bottom;transform:translateX(-50%);filter:drop-shadow(0 14px 14px rgba(0,0,0,.55)) drop-shadow(0 2px 3px rgba(0,0,0,.4));transition:transform 320ms var(--ease-out)}
 .pop-kangaroo{--h:150px}.pop-car{--h:104px}.pop-financial{--h:140px}.pop-figures{--h:132px}
-.pop-cake{--h:124px}.pop-affiliate{--h:146px}.pop-tea{--h:96px}.pop-accounting{--h:116px}
-.work .tag{position:absolute;top:24px;right:24px;z-index:3;font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:5px 10px;border-radius:999px;background:rgba(11,15,26,.82);color:var(--accent);backdrop-filter:blur(6px)}
+.pop-cake{--h:124px}
+.work .burst-wrap{overflow:hidden;background:#0b0f1a}
+.work .burst{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 400ms var(--ease-out)}.pop-affiliate{--h:146px}.pop-tea{--h:96px}.pop-accounting{--h:116px}
+.work .tag{position:absolute;left:10px;bottom:10px;z-index:3;font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:5px 10px;border-radius:999px;background:rgba(11,15,26,.82);color:var(--accent);backdrop-filter:blur(6px)}
 .work .body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
 .work h3{font-size:1.02rem;margin-bottom:6px}
 .work p{color:var(--muted);font-size:.88rem;margin-bottom:16px;flex:1}
@@ -171,6 +173,7 @@ header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-c
 .work .go::after{content:"";width:15px;height:15px;background:currentColor;-webkit-mask:var(--arrow) center/contain no-repeat;mask:var(--arrow) center/contain no-repeat;transition:transform 200ms var(--ease-out)}
 @media (hover:hover) and (pointer:fine){
   .work:hover{transform:translateY(-4px);border-color:rgba(0,224,95,.6)}.work:hover::after{opacity:1}
+  .work:hover .burst{transform:scale(1.05)}
   .work:hover .pop{transform:translateX(-50%) translateY(-8px) scale(1.04)}
   .work:hover .frame{transform:perspective(800px) rotateX(13deg) scale(.97)}
   .work:hover .shot{filter:brightness(.6) saturate(.85)}
@@ -263,7 +266,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 @media (max-width:560px){
   section{padding:70px 0}
   .pains,.work-grid,.steps{grid-template-columns:1fr}
-  .work .thumb{height:270px}.work .frame{bottom:70px}.work .pop{height:calc(var(--h) * 1.28)}
+  .work .pop{height:calc(var(--h) * 1.28)}
   .cta{padding:48px 22px}
 }
 @keyframes menuIn{from{opacity:0;transform:translateY(-8px)}}
@@ -442,28 +445,28 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
     </div>
     <div class="work-grid">
       <a class="work reveal zoom" href="https://kangarooshoes.com.my" target="_blank" rel="noopener">
-        <div class="thumb"><span class="tag">E-Commerce</span><div class="frame"><i></i><img class="shot" src="assets/work/shot-kangaroo.webp" alt="" loading="lazy" width="720" height="540"></div><img class="pop pop-kangaroo" src="assets/work/pop-kangaroo.webp" alt="Kangaroo boots e-commerce store" loading="lazy"></div>
+        <div class="thumb burst-wrap"><span class="tag">E-Commerce</span><img class="burst" src="assets/work/burst-kangaroo.webp" alt="Kangaroo shoe store website with a leather boot bursting out of the page" loading="lazy" width="960" height="720"></div>
         <div class="body"><h3>E-Commerce Store &amp; Corporate Website</h3><p>Online store and brand site for a footwear company.</p><span class="go">Visit Now</span></div></a>
-      <a class="work reveal zoom" href="https://sites.google.com/view/midzone-lifestyle/home" target="_blank" rel="noopener">
-        <div class="thumb"><span class="tag">Automotive</span><div class="frame"><i></i><img class="shot" src="assets/work/shot-car.webp" alt="" loading="lazy" width="720" height="540"></div><img class="pop pop-car" src="assets/work/pop-car.webp" alt="Toyota Alphard for car dealer agent" loading="lazy"></div>
+      <a class="work reveal zoom" href="https://samyap.github.io/mrecondealer/" target="_blank" rel="noopener">
+        <div class="thumb burst-wrap"><span class="tag">Automotive</span><img class="burst" src="assets/work/burst-car.webp" alt="MRECONDEALER website with a Toyota Vellfire driving out of the screen" loading="lazy" width="960" height="720"></div>
         <div class="body"><h3>Car Dealer Agent</h3><p>Stock display, vehicle specs and WhatsApp test-drive booking.</p><span class="go">Visit Now</span></div></a>
       <a class="work reveal zoom" href="https://samyap.github.io/banking-financial-advisor/" target="_blank" rel="noopener">
-        <div class="thumb"><span class="tag">Finance</span><div class="frame"><i></i><img class="shot" src="assets/work/shot-financial.webp" alt="" loading="lazy" width="720" height="540"></div><img class="pop pop-financial" src="assets/work/pop-financial.webp" alt="Financial service agent" loading="lazy"></div>
+        <div class="thumb burst-wrap"><span class="tag">Finance</span><img class="burst" src="assets/work/burst-financial.webp" alt="Banking and financial advisor website with the advisor reaching out of the screen" loading="lazy" width="960" height="720"></div>
         <div class="body"><h3>Financial Service Agent</h3><p>Trust-building page that drives client consultations.</p><span class="go">Visit Now</span></div></a>
       <a class="work reveal zoom" href="https://sites.google.com/view/mztoyshop/home" target="_blank" rel="noopener">
         <div class="thumb"><span class="tag">Collectibles</span><div class="frame"><i></i><img class="shot" src="assets/work/shot-figures.webp" alt="" loading="lazy" width="720" height="540"></div><img class="pop pop-figures" src="assets/work/pop-figures.webp" alt="Anime pre-order figure" loading="lazy"></div>
         <div class="body"><h3>Pre-Order Figures</h3><p>Pre-orders for Japanese anime collectibles.</p><span class="go">Visit Now</span></div></a>
       <a class="work reveal zoom" href="https://samyap.github.io/mugi.cakeshop/" target="_blank" rel="noopener">
-        <div class="thumb"><span class="tag">Food &amp; Bakery</span><div class="frame"><i></i><img class="shot" src="assets/work/shot-cake.webp" alt="" loading="lazy" width="720" height="540"></div><img class="pop pop-cake" src="assets/work/pop-cake.webp" alt="Homemade chocolate crepe cake" loading="lazy"></div>
+        <div class="thumb burst-wrap"><span class="tag">Food &amp; Bakery</span><img class="burst" src="assets/work/burst-cake.webp" alt="Mugi Cake Shop website with a baker and cake bursting out of the screen" loading="lazy" width="960" height="720"></div>
         <div class="body"><h3>Homemade Cake Shop</h3><p>Cake showcase with simple online ordering.</p><span class="go">Visit Now</span></div></a>
       <a class="work reveal zoom" href="https://samyap.github.io/mmama-sharing/" target="_blank" rel="noopener">
-        <div class="thumb"><span class="tag">Affiliate</span><div class="frame"><i></i><img class="shot" src="assets/work/shot-affiliate.webp" alt="" loading="lazy" width="720" height="540"></div><img class="pop pop-affiliate" src="assets/work/pop-affiliate.webp" alt="Mother shopping online with child" loading="lazy"></div>
+        <div class="thumb burst-wrap"><span class="tag">Affiliate</span><img class="burst" src="assets/work/burst-affiliate.webp" alt="MMama Sharing website with a toddler reaching out of the screen" loading="lazy" width="960" height="720"></div>
         <div class="body"><h3>Affiliate Sharing</h3><p>Product recommendations for a parenting creator.</p><span class="go">Visit Now</span></div></a>
-      <a class="work reveal zoom" href="https://sites.google.com/view/jian-en-tea/home" target="_blank" rel="noopener">
-        <div class="thumb"><span class="tag">Food &amp; Beverage</span><div class="frame"><i></i><img class="shot" src="assets/work/shot-tea.webp" alt="" loading="lazy" width="720" height="540"></div><img class="pop pop-tea" src="assets/work/pop-tea.webp" alt="Loose leaf tea" loading="lazy"></div>
+      <a class="work reveal zoom" href="https://samyap.github.io/jianen.teahouse/" target="_blank" rel="noopener">
+        <div class="thumb burst-wrap"><span class="tag">Food &amp; Beverage</span><img class="burst" src="assets/work/burst-tea.webp" alt="JIAN EN tea house website with tea leaves bursting through the page" loading="lazy" width="960" height="720"></div>
         <div class="body"><h3>Tea Shop</h3><p>Tea selections, brewing guides and WhatsApp ordering.</p><span class="go">Visit Now</span></div></a>
       <a class="work reveal zoom" href="https://samyap.github.io/ezy-innovation/" target="_blank" rel="noopener">
-        <div class="thumb"><span class="tag">Professional Service</span><div class="frame"><i></i><img class="shot" src="assets/work/shot-accounting.webp" alt="" loading="lazy" width="720" height="540"></div><img class="pop pop-accounting" src="assets/work/pop-accounting.webp" alt="Accountant at work" loading="lazy"></div>
+        <div class="thumb burst-wrap"><span class="tag">Professional Service</span><img class="burst" src="assets/work/burst-accounting.webp" alt="Ezy-Innovation accounting website with an accountant punching out of the screen" loading="lazy" width="960" height="720"></div>
         <div class="body"><h3>Accounting Service</h3><p>Service packages and consultation requests.</p><span class="go">Visit Now</span></div></a>
     </div>
   </div>
