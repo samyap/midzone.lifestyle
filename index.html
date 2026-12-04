@@ -12,6 +12,10 @@
 <meta property="og:description" content="Landing pages from RM499 + Shopee, Lazada & TikTok Shop setup and management.">
 <meta property="og:url" content="https://samyap.github.io/quickpages/">
 <meta name="theme-color" content="#0b0f1a">
+<meta property="og:image" content="https://samyap.github.io/quickpages/assets/icon-512.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,6 +26,8 @@
   "name": "Quickpages",
   "description": "Landing page and website design, plus Shopee, Lazada and TikTok Shop setup and management for small businesses.",
   "url": "https://samyap.github.io/quickpages/",
+  "logo": "https://samyap.github.io/quickpages/assets/icon-512.png",
+  "image": "https://samyap.github.io/quickpages/assets/icon-512.png",
   "telephone": "+60146551155",
   "areaServed": "Malaysia",
   "address": {"@type": "PostalAddress", "addressLocality": "Cheras", "addressRegion": "Kuala Lumpur", "addressCountry": "MY"},
@@ -63,7 +69,8 @@ header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdr
 header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{font-weight:800;font-size:1.35rem;display:flex;align-items:center;gap:8px}
-.logo span{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:.95rem}
+.logo img{height:36px;width:auto;display:block}
+@media (max-width:420px){.logo img{height:28px}}
 .nav ul{display:flex;gap:30px;list-style:none;font-weight:500;color:var(--muted)}
 .nav ul a:hover{color:var(--text)}
 .menu-btn{display:none;background:none;border:0;color:var(--text);font-size:1.6rem;cursor:pointer}
@@ -194,7 +201,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <header id="top">
   <div class="container nav">
-    <a href="#" class="logo"><span>⚡</span>Quickpages</a>
+    <a href="#" class="logo" aria-label="Quickpages home"><img src="assets/logo.png" alt="Quickpages" width="172" height="36"></a>
     <ul id="menu">
       <li><a href="#work">Showcase</a></li>
       <li><a href="#pricing">Pricing</a></li>
@@ -422,7 +429,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <footer>
   <div class="container foot">
-    <div><b style="color:var(--text)">⚡ Quickpages</b> · Cheras, Kuala Lumpur</div>
+    <div style="display:flex;align-items:center;gap:12px"><img src="assets/logo.png" alt="Quickpages" style="height:26px;width:auto"> · Cheras, Kuala Lumpur</div>
     <div>© <span id="yr">2026</span> Quickpages. All rights reserved.</div>
   </div>
 </footer>
