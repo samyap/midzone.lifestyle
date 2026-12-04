@@ -69,10 +69,8 @@ header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdr
 header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{font-weight:800;font-size:1.35rem;display:flex;align-items:center;gap:8px}
-.logo.wm{gap:0}
-.wm{font-weight:800;font-size:1.4rem;letter-spacing:-.03em;color:var(--text)}
-.wm b{color:var(--accent);font-weight:800}
-@media (max-width:420px){.logo.wm{font-size:1.1rem}}
+.logo img{height:46px;width:auto;display:block}
+@media (max-width:420px){.logo img{height:38px}}
 .nav ul{display:flex;gap:30px;list-style:none;font-weight:500;color:var(--muted)}
 .nav ul a:hover{color:var(--text)}
 .menu-btn{display:none;background:none;border:0;color:var(--text);font-size:1.6rem;cursor:pointer}
@@ -207,7 +205,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <header id="top">
   <div class="container nav">
-    <a href="#" class="logo wm" aria-label="Midzone Lifestyle home">midzone<b>.lifestyle</b></a>
+    <a href="#" class="logo" aria-label="Midzone Lifestyle home"><img src="assets/logo-dark.png" alt="Midzone Lifestyle – Website Design" width="900" height="267"></a>
     <ul id="menu">
       <li><a href="#work">Showcase</a></li>
       <li><a href="#pricing">Pricing</a></li>
@@ -435,7 +433,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <footer>
   <div class="container foot">
-    <div style="display:flex;align-items:center;gap:12px"><span class="wm" style="font-size:1.1rem">midzone<b>.lifestyle</b></span> · Cheras, Kuala Lumpur</div>
+    <div style="display:flex;align-items:center;gap:12px"><img src="assets/logo-dark.png" alt="Midzone Lifestyle" style="height:40px;width:auto"> · Cheras, Kuala Lumpur</div>
     <div>© <span id="yr">2026</span> Midzone Lifestyle. All rights reserved.</div>
   </div>
 </footer>
