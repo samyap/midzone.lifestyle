@@ -33,6 +33,7 @@
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Midzone Lifestyle",
+  "legalName": "MIDZONE ONLINE STORE",
   "description": "Landing page and website design, plus Shopee, Lazada and TikTok Shop setup and management for small businesses.",
   "url": "https://midzone.lifestyle/",
   "logo": "https://midzone.lifestyle/assets/icon-512.png",
@@ -177,6 +178,18 @@ header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-c
 footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
+/* FAQ */
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.faq-head{position:sticky;top:110px}
+.faq-item{border-bottom:1px solid var(--line);padding:4px 0}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-weight:700;font-size:1.05rem}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item .pm{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--accent);font-size:1.2rem;transition:transform .3s,background .3s}
+.faq-item[open] .pm{transform:rotate(45deg);background:rgba(0,224,95,.12)}
+.faq-item p{color:var(--muted);padding:0 50px 22px 0}
+.faq-item summary:hover{color:var(--accent)}
+@media (max-width:960px){.faq-wrap{grid-template-columns:1fr;gap:20px}.faq-head{position:static}}
+
 /* Floating WhatsApp */
 .wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 10px 30px -6px rgba(37,211,102,.7);animation:pulse 2.4s infinite}
 .wa svg{width:32px;height:32px;fill:#fff}
@@ -209,6 +222,86 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   .reveal{opacity:1;transform:none}
 }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much does a website cost with Midzone Lifestyle?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Our Starter Single Page website is RM499 one-time. There is no hosting fee. The only other cost is your own domain name (about RM150 a year, paid by you)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How long does it take to build my website?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A single-page landing page is ready in 5 days after we receive your content (logo, photos, prices and contact details)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need to pay monthly hosting fees?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Our websites have no monthly hosting fee. You only renew your domain name once a year."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you set up my Shopee, Lazada and TikTok Shop stores?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Our E-Commerce Store Launchpad (RM499 one-time) covers store setup on Shopee, Lazada and TikTok Shop, storefront design, initial product upload, and vouchers and follow-prize setup. It takes about 14 working days."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can you help fix my Shopee product listings?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Our Shopee Listing Fix is RM99 for 5 products: keyword research, English and Malay title and description rewrites, and main image feedback, delivered in 3 days."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you offer monthly store management?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Our All-in-One Store Management covers your website plus Shopee, Lazada and TikTok Shop: listings, seasonal banners, campaign sign-ups, ads management and a monthly report. Price is by quote, with a minimum of 3 months. Ad spend is paid by the client, and chat replies, packing and photography are not included."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many revisions are included?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Our website and store setup packages include 1 major and 2 minor revisions."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you only work with businesses in Kuala Lumpur?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We are based in Cheras, Kuala Lumpur, and work online with small businesses across Malaysia."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I get started?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "WhatsApp us at 014-655 1155 with a short description of your business. We will recommend the right package and give you a quote, with no obligation."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -219,6 +312,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <li><a href="#work">Showcase</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#process">How It Works</a></li>
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a href="/thank-you/?text=Hi%20Midzone%20Lifestyle%2C%20I%27m%20interested%20in%20your%20service" class="btn btn-primary" style="padding:10px 20px" target="_blank" rel="noopener">WhatsApp Us</a>
@@ -428,6 +522,28 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   </div>
 </section>
 
+<!-- FAQ -->
+<section id="faq">
+  <div class="container faq-wrap">
+    <div class="faq-head">
+      <span class="eyebrow reveal up">FAQ · 常见问题</span>
+      <h2 class="reveal up">Questions we often get</h2>
+      <p class="lead reveal up">Quick answers about pricing, timelines and what's included. Still unsure? WhatsApp us.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal up"><summary>How much does a website cost with Midzone Lifestyle?<span class="pm">+</span></summary><p>Our Starter Single Page website is RM499 one-time. There is no hosting fee. The only other cost is your own domain name (about RM150 a year, paid by you).</p></details>
+      <details class="faq-item reveal up"><summary>How long does it take to build my website?<span class="pm">+</span></summary><p>A single-page landing page is ready in 5 days after we receive your content (logo, photos, prices and contact details).</p></details>
+      <details class="faq-item reveal up"><summary>Do I need to pay monthly hosting fees?<span class="pm">+</span></summary><p>No. Our websites have no monthly hosting fee. You only renew your domain name once a year.</p></details>
+      <details class="faq-item reveal up"><summary>Can you set up my Shopee, Lazada and TikTok Shop stores?<span class="pm">+</span></summary><p>Yes. Our E-Commerce Store Launchpad (RM499 one-time) covers store setup on Shopee, Lazada and TikTok Shop, storefront design, initial product upload, and vouchers and follow-prize setup. It takes about 14 working days.</p></details>
+      <details class="faq-item reveal up"><summary>Can you help fix my Shopee product listings?<span class="pm">+</span></summary><p>Yes. Our Shopee Listing Fix is RM99 for 5 products: keyword research, English and Malay title and description rewrites, and main image feedback, delivered in 3 days.</p></details>
+      <details class="faq-item reveal up"><summary>Do you offer monthly store management?<span class="pm">+</span></summary><p>Yes. Our All-in-One Store Management covers your website plus Shopee, Lazada and TikTok Shop: listings, seasonal banners, campaign sign-ups, ads management and a monthly report. Price is by quote, with a minimum of 3 months. Ad spend is paid by the client, and chat replies, packing and photography are not included.</p></details>
+      <details class="faq-item reveal up"><summary>How many revisions are included?<span class="pm">+</span></summary><p>Our website and store setup packages include 1 major and 2 minor revisions.</p></details>
+      <details class="faq-item reveal up"><summary>Do you only work with businesses in Kuala Lumpur?<span class="pm">+</span></summary><p>We are based in Cheras, Kuala Lumpur, and work online with small businesses across Malaysia.</p></details>
+      <details class="faq-item reveal up"><summary>How do I get started?<span class="pm">+</span></summary><p>WhatsApp us at 014-655 1155 with a short description of your business. We will recommend the right package and give you a quote, with no obligation.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- CTA -->
 <section id="contact">
   <div class="container">
@@ -443,7 +559,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <footer>
   <div class="container foot">
     <div style="display:flex;align-items:center;gap:12px"><img src="assets/logo-dark.png" alt="Midzone Lifestyle" style="height:40px;width:auto"> · Cheras, Kuala Lumpur</div>
-    <div>© <span id="yr">2026</span> Midzone Lifestyle. All rights reserved.</div>
+    <div>© <span id="yr">2026</span> Midzone Lifestyle, a brand of MIDZONE ONLINE STORE. All rights reserved.</div>
   </div>
 </footer>
 

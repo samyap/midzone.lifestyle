@@ -1,0 +1,27 @@
+# Midzone Lifestyle
+
+> Midzone Lifestyle (https://midzone.lifestyle/) is a website design and e-commerce service brand of MIDZONE ONLINE STORE, based in Cheras, Kuala Lumpur, Malaysia. It builds fast, mobile-friendly landing pages and websites for small businesses, and sets up and manages Shopee, Lazada and TikTok Shop stores.
+
+## Services and prices (MYR)
+
+- Starter Single Page website: RM499 one-time. Long-form landing page with WhatsApp integration, Google Form lead capture and YouTube video embed. Ready in 5 days. 1 major + 2 minor revisions. No hosting fee; custom domain (about RM150/year) paid by the client.
+- Shopee Listing Fix: RM99 for 5 products. Keyword research, English and Malay title and description rewrites, main image feedback. 3-day delivery.
+- E-Commerce Store Launchpad: RM499 one-time. Shopee, Lazada and TikTok Shop setup, storefront design, initial product upload, vouchers and follow-prize setup. About 14 working days.
+- All-in-One Store Management: price by quote, minimum 3 months. Website plus Shopee, Lazada and TikTok Shop listings, seasonal banners, campaign sign-ups, ads management and a monthly report. Ad spend paid by the client.
+- AI Commercial Video: RM200 per 15-second video, 9:16 and 16:9 formats.
+
+## Contact
+
+- WhatsApp / phone: +60 14-655 1155 (https://wa.me/60146551155)
+- Website: https://midzone.lifestyle/
+- Location: Cheras, Kuala Lumpur, Malaysia. Works online with businesses across Malaysia.
+
+## Example projects
+
+- Banking & Financial Advisor website: https://samyap.github.io/banking-financial-advisor/
+- JIAN EN 建恩茶 tea house website: https://samyap.github.io/jianen.teahouse/
+- Kangaroo Shoes e-commerce and corporate website: https://kangarooshoes.com.my
+
+## Pages
+
+- [Home, services, pricing and FAQ](https://midzone.lifestyle/)
