@@ -158,7 +158,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 .mobile-bar{display:none}
 
 /* photos */
-.hero-photo{position:absolute;inset:0;background:url(img/hero.jpg) center/cover no-repeat;opacity:.55}
+.hero-photo{position:absolute;inset:0;background:url(img/hero.jpg?v=20261208b) center/cover no-repeat;opacity:.55}
 .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 20%,rgba(15,17,21,.6) 60%,rgba(15,17,21,.85))}
 .svc{padding:0;overflow:hidden}
 .svc .ph{height:150px;background:linear-gradient(135deg,#2a2018,#1d2129);position:relative}
@@ -210,6 +210,11 @@ img.miss{display:none}
   .logo small{display:none}
 }
 </style>
+<script>function imgRetry(el){
+  if(!el.dataset.retried){ el.dataset.retried="1"; el.src = el.src.split("?")[0] + "?v=" + Date.now(); }
+  else el.classList.add("miss");
+}
+</script>
 </head>
 <body>
 
@@ -301,7 +306,7 @@ img.miss{display:none}
       <div class="why-item rv"><b>1 hr</b><span data-ms="Servis ekspres" data-en="Express service" data-zh="快速保养"></span><p data-ms="Tukar minyak hitam biasa siap dalam sejam." data-en="Standard oil change done in about an hour." data-zh="一般换机油约一小时完成。"></p></div>
       <div class="why-item rv"><b>✓</b><span data-ms="Waranti kerja" data-en="Work warranty" data-zh="施工保修"></span><p data-ms="Kerja kami dijamin, datang balik jika ada masalah." data-en="Our work is guaranteed. Come back if anything is wrong." data-zh="施工有保障，有问题随时回来。"></p></div>
     </div>
-    <div class="why-img rv"><img src="img/mechanic-customer.jpg" alt="Mechanic explaining to customer" loading="lazy" onerror="this.classList.add('miss')"></div>
+    <div class="why-img rv"><img src="img/mechanic-customer.jpg?v=20261208b" alt="Mechanic explaining to customer" loading="lazy" onerror="imgRetry(this)"></div>
     </div>
   </div>
 </section>
@@ -312,10 +317,10 @@ img.miss{display:none}
     <div class="eyebrow" data-ms="Bengkel Kami" data-en="Inside Our Workshop" data-zh="店内环境"></div>
     <h2 data-ms="Bersih, kemas &amp; lengkap" data-en="Clean, organised &amp; fully equipped" data-zh="干净整洁，设备齐全"></h2>
     <div class="gallery">
-      <figure class="rv"><img src="img/gallery-workshop.jpg" alt="Workshop" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Ruang kerja dengan 4 lif kereta" data-en="Work bays with 4 car lifts" data-zh="4 个升降台工位"></figcaption></figure>
-      <figure class="rv"><img src="img/gallery-diagnosis.jpg" alt="Diagnosis" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Scanner diagnosis moden" data-en="Modern diagnostic scanner" data-zh="现代电脑检测仪"></figcaption></figure>
-      <figure class="rv"><img src="img/gallery-parts.jpg" alt="Parts" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Part &amp; minyak berkualiti" data-en="Quality parts &amp; oils" data-zh="优质零件与机油"></figcaption></figure>
-      <figure class="rv"><img src="img/gallery-handover.jpg" alt="Car handover" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Kereta siap, sedia diambil" data-en="Ready for collection" data-zh="完工交车"></figcaption></figure>
+      <figure class="rv"><img src="img/gallery-workshop.jpg?v=20261208b" alt="Workshop" loading="lazy" onerror="imgRetry(this)"><figcaption data-ms="Ruang kerja dengan 4 lif kereta" data-en="Work bays with 4 car lifts" data-zh="4 个升降台工位"></figcaption></figure>
+      <figure class="rv"><img src="img/gallery-diagnosis.jpg?v=20261208b" alt="Diagnosis" loading="lazy" onerror="imgRetry(this)"><figcaption data-ms="Scanner diagnosis moden" data-en="Modern diagnostic scanner" data-zh="现代电脑检测仪"></figcaption></figure>
+      <figure class="rv"><img src="img/gallery-parts.jpg?v=20261208b" alt="Parts" loading="lazy" onerror="imgRetry(this)"><figcaption data-ms="Part &amp; minyak berkualiti" data-en="Quality parts &amp; oils" data-zh="优质零件与机油"></figcaption></figure>
+      <figure class="rv"><img src="img/gallery-handover.jpg?v=20261208b" alt="Car handover" loading="lazy" onerror="imgRetry(this)"><figcaption data-ms="Kereta siap, sedia diambil" data-en="Ready for collection" data-zh="完工交车"></figcaption></figure>
     </div>
   </div>
 </section>
@@ -345,7 +350,7 @@ img.miss{display:none}
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg><span data-ms="Boleh tukar atau batal slot" data-en="Change or cancel anytime" data-zh="可随时更改或取消"></span></li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg><span data-ms="Tiada caj tempahan" data-en="No booking fee" data-zh="不收预约费"></span></li>
       </ul>
-      <div class="book-photo"><img src="img/booking-whatsapp.jpg" alt="Booking on WhatsApp" loading="lazy" onerror="this.classList.add('miss')"></div>
+      <div class="book-photo"><img src="img/booking-whatsapp.jpg?v=20261208b" alt="Booking on WhatsApp" loading="lazy" onerror="imgRetry(this)"></div>
     </div>
     <form id="bookForm" class="rv">
       <div><label data-ms="Nama" data-en="Name" data-zh="姓名"></label><input id="fName" required></div>
@@ -476,7 +481,7 @@ function render(){
   document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on", b.dataset.l===lang));
 
   document.getElementById("svcGrid").innerHTML = SERVICES.map((s,i)=>`
-    <div class="svc rv in"><div class="ph"><img src="img/svc-${SVC_IMG[i]}.jpg" alt="" loading="lazy" onerror="this.classList.add('miss')"></div><div class="body"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.ic}</svg></div>
+    <div class="svc rv in"><div class="ph"><img src="img/svc-${SVC_IMG[i]}.jpg?v=20261208b" alt="" loading="lazy" onerror="imgRetry(this)"></div><div class="body"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.ic}</svg></div>
     <h3>${s[lang][0]}</h3><p>${s[lang][1]}</p><div class="price"><small>${T.from[lang]}</small> ${s.p}</div></div></div>`).join("");
 
   const sel = document.getElementById("fSvc");
