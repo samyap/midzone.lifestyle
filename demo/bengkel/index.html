@@ -158,7 +158,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 .mobile-bar{display:none}
 
 /* photos */
-.hero-photo{position:absolute;inset:0;background:url(img/hero.jpg) center/cover no-repeat;opacity:.38}
+.hero-photo{position:absolute;inset:0;background:url(img/hero.jpg) center/cover no-repeat;opacity:.55}
 .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 20%,rgba(15,17,21,.6) 60%,rgba(15,17,21,.85))}
 .svc{padding:0;overflow:hidden}
 .svc .ph{height:150px;background:linear-gradient(135deg,#2a2018,#1d2129);position:relative}
@@ -167,9 +167,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 .svc .body{padding:20px 22px 22px;position:relative}
 .svc .ic{position:absolute;top:-26px;left:20px;margin:0;background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.4)}
 .svc h3{margin-top:22px}
-.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px;margin-top:40px}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px;margin-top:40px}
 .gallery figure{position:relative;border-radius:var(--radius);overflow:hidden;background:linear-gradient(135deg,#2a2018,#1d2129)}
 .gallery figure:first-child{grid-row:span 2}
+.gallery figure:last-child{grid-column:span 2}
 .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .gallery figure:hover img{transform:scale(1.05)}
 .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-weight:600;font-size:14.5px}
@@ -190,6 +191,8 @@ img.miss{display:none}
   .why-img{min-height:240px}
   .gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}
   .gallery figure:first-child{grid-column:span 2;grid-row:auto}
+  .gallery figure:last-child{grid-column:span 2}
+  .gallery{grid-template-rows:240px 160px 200px}
   .navlinks{display:none}
   .hero .wrap,.book .wrap,.loc .wrap{grid-template-columns:1fr}
   .why-grid{grid-template-columns:1fr 1fr}
@@ -312,7 +315,6 @@ img.miss{display:none}
       <figure class="rv"><img src="img/gallery-workshop.jpg" alt="Workshop" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Ruang kerja dengan 4 lif kereta" data-en="Work bays with 4 car lifts" data-zh="4 个升降台工位"></figcaption></figure>
       <figure class="rv"><img src="img/gallery-diagnosis.jpg" alt="Diagnosis" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Scanner diagnosis moden" data-en="Modern diagnostic scanner" data-zh="现代电脑检测仪"></figcaption></figure>
       <figure class="rv"><img src="img/gallery-parts.jpg" alt="Parts" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Part &amp; minyak berkualiti" data-en="Quality parts &amp; oils" data-zh="优质零件与机油"></figcaption></figure>
-      <figure class="rv"><img src="img/gallery-lounge.jpg" alt="Waiting area" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Ruang menunggu berhawa dingin" data-en="Air-conditioned waiting area" data-zh="冷气休息区"></figcaption></figure>
       <figure class="rv"><img src="img/gallery-handover.jpg" alt="Car handover" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Kereta siap, sedia diambil" data-en="Ready for collection" data-zh="完工交车"></figcaption></figure>
     </div>
   </div>
