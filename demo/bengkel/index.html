@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ms">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ProAuto Service Centre – Bengkel Kereta Cheras | Demo by Midzone Lifestyle</title>
+<title>ProAuto Service Centre – Car Workshop Cheras | Demo by Midzone Lifestyle</title>
 <meta name="description" content="Contoh website bengkel kereta: servis, tukar minyak hitam, brek, aircond, tayar. Tempah slot melalui WhatsApp.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0f1115">
@@ -157,11 +157,39 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
 .mobile-bar{display:none}
 
+/* photos */
+.hero-photo{position:absolute;inset:0;background:url(img/hero.jpg) center/cover no-repeat;opacity:.38}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 20%,rgba(15,17,21,.6) 60%,rgba(15,17,21,.85))}
+.svc{padding:0;overflow:hidden}
+.svc .ph{height:150px;background:linear-gradient(135deg,#2a2018,#1d2129);position:relative}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.svc:hover .ph img{transform:scale(1.06)}
+.svc .body{padding:20px 22px 22px;position:relative}
+.svc .ic{position:absolute;top:-26px;left:20px;margin:0;background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.svc h3{margin-top:22px}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px;margin-top:40px}
+.gallery figure{position:relative;border-radius:var(--radius);overflow:hidden;background:linear-gradient(135deg,#2a2018,#1d2129)}
+.gallery figure:first-child{grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-weight:600;font-size:14.5px}
+.book-photo{margin-top:26px;border-radius:var(--radius);overflow:hidden;height:220px;background:linear-gradient(135deg,#2a2018,#1d2129)}
+.book-photo img{width:100%;height:100%;object-fit:cover}
+.why-wrap{display:grid;grid-template-columns:1fr 380px;gap:40px;align-items:center}
+.why-img{border-radius:20px;overflow:hidden;height:100%;min-height:340px;background:linear-gradient(135deg,#2a2018,#1d2129)}
+.why-img img{width:100%;height:100%;object-fit:cover}
+.why-wrap .why-grid{grid-template-columns:1fr 1fr}
+img.miss{display:none}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1;transform:none}
 
 @media (max-width:900px){
+  .why-wrap{grid-template-columns:1fr}
+  .why-img{min-height:240px}
+  .gallery{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}
+  .gallery figure:first-child{grid-column:span 2;grid-row:auto}
   .navlinks{display:none}
   .hero .wrap,.book .wrap,.loc .wrap{grid-template-columns:1fr}
   .why-grid{grid-template-columns:1fr 1fr}
@@ -201,7 +229,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
     </nav>
     <div class="navright">
       <div class="lang" role="group" aria-label="Language">
-        <button data-l="ms">BM</button><button data-l="en">EN</button><button data-l="zh">中文</button>
+        <button data-l="en">EN</button><button data-l="ms">BM</button><button data-l="zh">中文</button>
       </div>
       <a class="btn btn-wa btn-sm wa-link" href="#" target="_blank" rel="noopener">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.38 9.38 0 0 1-1.44-5.01c0-5.19 4.23-9.42 9.43-9.42 2.52 0 4.88.98 6.66 2.76a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.42-9.43 9.42zm8.02-17.44A11.27 11.27 0 0 0 12.04.75C5.8.75.72 5.83.72 12.07c0 2 .52 3.94 1.51 5.66L.62 23.25l5.65-1.48a11.3 11.3 0 0 0 5.77 1.47h.01c6.24 0 11.32-5.08 11.32-11.32 0-3.02-1.18-5.87-3.31-8z"/></svg>
@@ -215,6 +243,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 
 <!-- HERO -->
 <section class="hero">
+  <div class="hero-photo"></div>
   <div class="wrap">
     <div>
       <div class="badge">⭐ <span data-ms="Bengkel dipercayai penduduk Cheras" data-en="Trusted by Cheras drivers" data-zh="Cheras 车主信赖的修车厂"></span></div>
@@ -262,11 +291,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   <div class="wrap">
     <div class="eyebrow" data-ms="Kenapa Pilih Kami" data-en="Why Choose Us" data-zh="为什么选择我们"></div>
     <h2 data-ms="Tiada kejutan bila bayar bil" data-en="No surprises on your bill" data-zh="结账没有惊吓"></h2>
+    <div class="why-wrap">
     <div class="why-grid">
       <div class="why-item rv"><b>10+</b><span data-ms="Tahun pengalaman" data-en="Years of experience" data-zh="年经验"></span><p data-ms="Mekanik berpengalaman untuk kereta tempatan &amp; import." data-en="Experienced mechanics for local &amp; imported cars." data-zh="本地车与进口车都熟悉的老师傅。"></p></div>
       <div class="why-item rv"><b>RM</b><span data-ms="Harga telus" data-en="Transparent pricing" data-zh="价格透明"></span><p data-ms="Kami tunjuk part lama &amp; sebut harga sebelum tukar." data-en="We show you the old part and quote before replacing." data-zh="更换前先给您看旧零件并报价。"></p></div>
       <div class="why-item rv"><b>1 hr</b><span data-ms="Servis ekspres" data-en="Express service" data-zh="快速保养"></span><p data-ms="Tukar minyak hitam biasa siap dalam sejam." data-en="Standard oil change done in about an hour." data-zh="一般换机油约一小时完成。"></p></div>
       <div class="why-item rv"><b>✓</b><span data-ms="Waranti kerja" data-en="Work warranty" data-zh="施工保修"></span><p data-ms="Kerja kami dijamin, datang balik jika ada masalah." data-en="Our work is guaranteed. Come back if anything is wrong." data-zh="施工有保障，有问题随时回来。"></p></div>
+    </div>
+    <div class="why-img rv"><img src="img/mechanic-customer.jpg" alt="Mechanic explaining to customer" loading="lazy" onerror="this.classList.add('miss')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow" data-ms="Bengkel Kami" data-en="Inside Our Workshop" data-zh="店内环境"></div>
+    <h2 data-ms="Bersih, kemas &amp; lengkap" data-en="Clean, organised &amp; fully equipped" data-zh="干净整洁，设备齐全"></h2>
+    <div class="gallery">
+      <figure class="rv"><img src="img/gallery-workshop.jpg" alt="Workshop" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Ruang kerja dengan 4 lif kereta" data-en="Work bays with 4 car lifts" data-zh="4 个升降台工位"></figcaption></figure>
+      <figure class="rv"><img src="img/gallery-diagnosis.jpg" alt="Diagnosis" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Scanner diagnosis moden" data-en="Modern diagnostic scanner" data-zh="现代电脑检测仪"></figcaption></figure>
+      <figure class="rv"><img src="img/gallery-parts.jpg" alt="Parts" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Part &amp; minyak berkualiti" data-en="Quality parts &amp; oils" data-zh="优质零件与机油"></figcaption></figure>
+      <figure class="rv"><img src="img/gallery-lounge.jpg" alt="Waiting area" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Ruang menunggu berhawa dingin" data-en="Air-conditioned waiting area" data-zh="冷气休息区"></figcaption></figure>
+      <figure class="rv"><img src="img/gallery-handover.jpg" alt="Car handover" loading="lazy" onerror="this.classList.add('miss')"><figcaption data-ms="Kereta siap, sedia diambil" data-en="Ready for collection" data-zh="完工交车"></figcaption></figure>
     </div>
   </div>
 </section>
@@ -296,6 +343,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg><span data-ms="Boleh tukar atau batal slot" data-en="Change or cancel anytime" data-zh="可随时更改或取消"></span></li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg><span data-ms="Tiada caj tempahan" data-en="No booking fee" data-zh="不收预约费"></span></li>
       </ul>
+      <div class="book-photo"><img src="img/booking-whatsapp.jpg" alt="Booking on WhatsApp" loading="lazy" onerror="this.classList.add('miss')"></div>
     </div>
     <form id="bookForm" class="rv">
       <div><label data-ms="Nama" data-en="Name" data-zh="姓名"></label><input id="fName" required></div>
@@ -381,6 +429,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 const WA_NUMBER = "60146551155";
 const WA_PREFIX = "[DEMO BENGKEL] ";
 
+const SVC_IMG = ["oil", "brakes", "aircond", "tyres", "battery", "diagnosis", "gearbox", "suspension"];
 const SERVICES = [
   {ic:'<path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>', ms:["Tukar Minyak Hitam","Minyak enjin, penapis minyak &amp; pemeriksaan 20 perkara."], en:["Oil Change","Engine oil, oil filter &amp; 20-point check."], zh:["更换机油","机油、机油滤芯及 20 项检查。"], p:"RM 99"},
   {ic:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/>', ms:["Brek","Tukar pad brek, skim disc &amp; minyak brek."], en:["Brakes","Brake pads, disc skimming &amp; brake fluid."], zh:["刹车","换刹车片、磨刹车碟及刹车油。"], p:"RM 120"},
@@ -410,8 +459,8 @@ const T = {
   bk:{ms:["Tempahan Servis","Nama","Kereta","Servis","Tarikh","Nota"],en:["Service Booking","Name","Car","Service","Date","Notes"],zh:["保养预约","姓名","车型","服务","日期","备注"]}
 };
 
-let lang = "ms";
-try{ lang = localStorage.getItem("demoLang") || "ms"; }catch(e){}
+let lang = "en";
+try{ lang = localStorage.getItem("demoLang2") || "en"; }catch(e){}
 
 const fmt = n => (n<10?"0":"")+n+":00";
 function nowKL(){ // Malaysia time regardless of viewer's device
@@ -424,9 +473,9 @@ function render(){
   document.querySelectorAll("[data-"+lang+"]").forEach(el=>el.innerHTML = el.getAttribute("data-"+lang));
   document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on", b.dataset.l===lang));
 
-  document.getElementById("svcGrid").innerHTML = SERVICES.map(s=>`
-    <div class="svc rv in"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.ic}</svg></div>
-    <h3>${s[lang][0]}</h3><p>${s[lang][1]}</p><div class="price"><small>${T.from[lang]}</small> ${s.p}</div></div>`).join("");
+  document.getElementById("svcGrid").innerHTML = SERVICES.map((s,i)=>`
+    <div class="svc rv in"><div class="ph"><img src="img/svc-${SVC_IMG[i]}.jpg" alt="" loading="lazy" onerror="this.classList.add('miss')"></div><div class="body"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.ic}</svg></div>
+    <h3>${s[lang][0]}</h3><p>${s[lang][1]}</p><div class="price"><small>${T.from[lang]}</small> ${s.p}</div></div></div>`).join("");
 
   const sel = document.getElementById("fSvc");
   sel.innerHTML = SERVICES.map(s=>{const t=s[lang][0].replace(/&amp;/g,"&");return `<option>${t}</option>`}).join("");
@@ -446,7 +495,7 @@ function render(){
 }
 
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{
-  lang=b.dataset.l; try{localStorage.setItem("demoLang",lang)}catch(e){} render();
+  lang=b.dataset.l; try{localStorage.setItem("demoLang2",lang)}catch(e){} render();
 });
 
 document.getElementById("fDate").min = new Date().toISOString().slice(0,10);
