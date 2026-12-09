@@ -8,6 +8,7 @@ Websites
 - Premium Website: RM499 one-time (launch offer for the first 10 clients; normal price RM1,499). Animated one-page website with scroll effects, up to 8 sections, WhatsApp button, 1 extra language (English, Malay or Chinese), Google Business Profile setup, basic SEO, free hosting and SSL. 7–10 working days, 2 revision rounds.
 - Custom Domain: from RM150 per year, depending on the domain.
 - Website Care Plan: RM899 per month (minimum 3 months). Up to 4 content updates or 1 new section a month, checks, backup, priority support.
+- Google Marketing Setup (website add-on): RM299 one-time. Google Search Console, Google Tag Manager, Google Analytics 4 with WhatsApp-click tracking, Google Ads account with conversion tracking and 1 search campaign. Ad spend paid by the client.
 
 AI & Automation (monthly, minimum 3 months)
 - AI Smart Website: RM1,499 per month. Website care plus a 24-hour AI chat (English, Malay, Chinese) that answers from the business's own information and hands enquiries to WhatsApp, booking or order form. Up to 2,000 chats a month.
