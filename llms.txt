@@ -4,11 +4,25 @@
 
 ## Services and prices (MYR)
 
-- Starter Single Page website: RM499 one-time. Long-form landing page with WhatsApp integration, Google Form lead capture and YouTube video embed. Ready in 5 days. 1 major + 2 minor revisions. No hosting fee; custom domain (about RM150/year) paid by the client.
-- Shopee Listing Fix: RM99 for 5 products. Keyword research, English and Malay title and description rewrites, main image feedback. 3-day delivery.
-- E-Commerce Store Launchpad: RM499 one-time. Shopee, Lazada and TikTok Shop setup, storefront design, initial product upload, vouchers and follow-prize setup. About 14 working days.
-- All-in-One Store Management: price by quote, minimum 3 months. Website plus Shopee, Lazada and TikTok Shop listings, seasonal banners, campaign sign-ups, ads management and a monthly report. Ad spend paid by the client.
-- AI Commercial Video: RM200 per 15-second video, 9:16 and 16:9 formats.
+Websites
+- Premium Website: RM499 one-time (launch offer for the first 10 clients; normal price RM1,499). Animated one-page website with scroll effects, up to 8 sections, WhatsApp button, 1 extra language (English, Malay or Chinese), Google Business Profile setup, basic SEO, free hosting and SSL. 7–10 working days, 2 revision rounds.
+- Custom Domain: from RM150 per year, depending on the domain.
+- Website Care Plan: RM899 per month (minimum 3 months). Up to 4 content updates or 1 new section a month, checks, backup, priority support.
+
+AI & Automation (monthly, minimum 3 months)
+- AI Smart Website: RM1,499 per month. Website care plus a 24-hour AI chat (English, Malay, Chinese) that answers from the business's own information and hands enquiries to WhatsApp, booking or order form. Up to 2,000 chats a month.
+- AI Pro: RM1,999 per month. AI Smart Website plus 2 AI tools (receipt scanner, name card scanner, business back office, AI office assistant).
+- AI Automation Partner: RM2,999 per month. AI Pro plus one custom AI workflow (orders, stock, production or reports) and monthly improvements.
+
+E-commerce & Social Media
+- SiteGiant E-commerce Setup: RM2,499 per year. Online store with payment gateway, Shopee, Lazada and TikTok Shop connected with product, stock and order sync, up to 50 products. SiteGiant subscription and transaction fees paid by the client.
+- Campaign Banner Set: RM150 per set of 5 designs.
+- AI Commercial Video: RM200 per 15-second video.
+- Social Media Management: RM999 per month, 12 Facebook and Instagram posts.
+- Social Media Management Plus: RM1,499 per month, 20 posts and 4 AI short videos.
+
+Other
+- On-site Visit: RM100 per visit, up to 2 hours, Klang Valley.
 
 ## Contact
 
