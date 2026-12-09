@@ -81,7 +81,7 @@ html{scrollbar-color:#2b3963 var(--bg);accent-color:var(--accent);caret-color:va
 .work:focus-visible{border-radius:20px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 .container{width:min(1140px,92%);margin:0 auto}
 section{padding:96px 0;position:relative}
@@ -122,7 +122,7 @@ header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-c
 .grid-bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(circle at center,#000 20%,transparent 70%);opacity:.35}
 @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,30px)}}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
-.hero h1{font-size:clamp(2.3rem,5.4vw,4rem);margin-bottom:22px}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.4rem);margin-bottom:22px}
 .typed{color:var(--accent)}
 .caret{display:inline-block;width:3px;height:.9em;background:var(--accent);margin-left:4px;vertical-align:-0.08em;animation:blink 1s step-end infinite}
 @keyframes blink{50%{opacity:0}}
@@ -155,6 +155,70 @@ header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-c
 .pain .ic .i{width:22px;height:22px}
 .pain h3{font-size:1.08rem;margin-bottom:8px}
 .pain p{color:var(--muted);font-size:.93rem}
+
+
+/* ===== Redesign: hero stage (parallax layers) ===== */
+.hero{min-height:100vh}
+.hero-copy{position:relative;z-index:2}
+.stage{position:relative;height:min(560px,62vh);min-height:420px}
+.stage .layer{position:absolute;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 70px -30px rgba(0,0,0,.9);background:var(--card);will-change:transform}
+.stage .layer img{width:100%;height:100%;object-fit:cover;display:block}
+.stage .l1{width:62%;aspect-ratio:4/3;left:0;top:4%;transform:rotate(-7deg);z-index:1}
+.stage .l2{width:56%;aspect-ratio:4/3;right:-2%;top:0;transform:rotate(6deg);z-index:2}
+.stage .l3{width:60%;aspect-ratio:4/3;left:8%;bottom:2%;transform:rotate(4deg);z-index:3}
+.stage .l4{width:48%;aspect-ratio:4/3;right:2%;bottom:10%;transform:rotate(-5deg);z-index:4}
+.stage .chip{position:absolute;z-index:5;display:flex;align-items:center;gap:8px;background:rgba(21,28,49,.92);border:1px solid var(--line);backdrop-filter:blur(8px);padding:10px 16px;border-radius:999px;font-weight:700;font-size:.86rem;box-shadow:0 18px 30px -14px rgba(0,0,0,.8)}
+.stage .chip span{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(0,224,95,.2)}
+.stage .c1{left:-6%;top:44%}.stage .c2{right:4%;top:-4%}
+.scroll-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-cue i{width:1px;height:40px;background:linear-gradient(var(--accent),transparent);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* ===== scroll-linked ribbon ===== */
+.ribbon{border-block:1px solid var(--line);background:var(--bg2);padding:34px 0;overflow:hidden;white-space:nowrap}
+.rrow{display:flex;gap:56px;font-weight:800;font-size:clamp(1.8rem,5vw,3.6rem);letter-spacing:-.02em;line-height:1.15;will-change:transform}
+.rrow.r2{color:transparent;-webkit-text-stroke:1.2px var(--accent);margin-top:8px}
+.rrow span{display:inline-flex;align-items:center;gap:56px}
+.rrow span::after{content:"";width:.28em;height:.28em;background:var(--accent);transform:rotate(45deg);display:inline-block}
+.rrow.r2 span::after{background:transparent;border:1.5px solid var(--accent)}
+/* ===== sticky pain points ===== */
+.pain-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:stretch}
+.pain-side{position:relative}
+.pain-sticky{position:sticky;top:120px}
+.pain-count{display:flex;align-items:baseline;gap:10px;margin-top:34px;font-weight:800}
+.pain-count b{font-size:clamp(4rem,9vw,7rem);line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.pain-count span{color:var(--muted);font-size:1.4rem}
+.pain-rail{height:3px;background:var(--line);border-radius:3px;margin-top:18px;max-width:320px;overflow:hidden}
+.pain-rail i{display:block;height:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(.25);transition:transform 400ms var(--ease-out)}
+.pain-list{display:flex;flex-direction:column;gap:26px;padding:6vh 0 10vh}
+.pain-list .pain{min-height:42vh;display:flex;flex-direction:column;justify-content:center;padding:40px;opacity:.35;transform:scale(.96);transition:opacity 450ms ease,transform 450ms var(--ease-out),border-color 300ms ease}
+.pain-list .pain.on{opacity:1;transform:none;border-color:rgba(0,224,95,.55)}
+.pain-list .pain h3{font-size:1.5rem;margin-bottom:12px}
+.pain-list .pain p{font-size:1.02rem}
+.pain .fix{margin-top:20px;font-weight:700;color:var(--accent);font-size:.9rem}
+/* ===== pinned process ===== */
+.steps{position:relative}
+.steps .step::before{display:none}
+.steps .step{border-left:0}
+.sline{position:absolute;left:28px;right:28px;top:51px;height:3px;background:var(--line);border-radius:3px;z-index:0}
+.sline i{display:block;height:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--sl,0))}
+.step{position:relative;z-index:1}
+.step .sn{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);border:2px solid var(--line);color:var(--muted);font-size:1.1rem;margin-bottom:18px;transition:all 350ms var(--ease-out)}
+.step.lit .sn{background:var(--accent);border-color:var(--accent);color:var(--ink);box-shadow:0 0 0 8px rgba(0,224,95,.15)}
+.js .steps.pinfx .step{opacity:.35;transform:translateY(16px);transition:opacity 400ms ease,transform 500ms var(--ease-out)}
+.js .steps.pinfx .step.lit{opacity:1;transform:none}
+#ctaH{will-change:transform}
+@media (max-width:900px){
+  .stage{height:420px;margin-top:20px}
+  .pain-grid{grid-template-columns:1fr;gap:20px}
+  .pain-sticky{position:static}
+  .pain-count{margin-top:20px}
+  .pain-list{padding:0}.pain-list .pain{min-height:0;padding:28px}
+  .sline{display:none}
+}
+@media (max-width:600px){
+  .stage{height:330px;min-height:0}
+  .stage .c1{left:0}
+}
 
 /* Showcase */
 .work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px}
@@ -415,12 +479,12 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <main>
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="hero">
   <div class="blob b1"></div><div class="blob b2"></div><div class="grid-bg"></div>
   <div class="container hero-grid">
-    <div>
-      <h1 class="reveal up">Fast, clean, high-converting<br><span class="typed" id="typed">landing pages</span><span class="caret"></span></h1>
-      <p class="lead reveal up">We build websites that bring you WhatsApp enquiries, and set up and manage your Shopee, Lazada &amp; TikTok Shop stores. <b style="color:var(--text)">Live in 7–10 working days.</b></p>
+    <div class="hero-copy">
+      <h1 class="reveal up">Websites, AI &amp; online stores that bring you<br><span class="typed" id="typed">more customers</span><span class="caret"></span></h1>
+      <p class="lead reveal up">Premium websites from RM499, AI website chat, SiteGiant e-commerce and social media for Malaysian small businesses. <b style="color:var(--text)">Live in 7–10 working days.</b></p>
       <div class="hero-ctas reveal up">
         <a href="#pricing" class="btn btn-primary">See Packages <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a href="#work" class="btn btn-ghost">View Our Work</a>
@@ -428,37 +492,43 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <div class="badges reveal up">
         <div><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span><b>WhatsApp</b> integrated</span></div>
         <div><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg><span>From <b>RM499</b></span></div>
-        <div><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg><span><b>No</b> hosting fee</span></div>
+        <div><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg><span>AI chat in <b>EN · BM · 中文</b></span></div>
       </div>
     </div>
-    <div class="mockup reveal right" aria-hidden="true">
-      <div class="dots"><i></i><i></i><i></i></div>
-      <div class="mock-hero">Your Business Here</div>
-      <div class="mock-row"><div></div><div></div><div></div></div>
-      <div class="mock-bar"></div><div class="mock-bar s"></div>
-      <div class="mock-btn">Order on WhatsApp</div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="layer l1" data-speed="0.7"><img src="assets/work/burst-car.webp" alt="" width="960" height="720"></div>
+      <div class="layer l2" data-speed="1.3"><img src="assets/work/burst-cake.webp" alt="" width="960" height="720"></div>
+      <div class="layer l3" data-speed="1.0"><img src="assets/work/burst-financial.webp" alt="" width="960" height="720"></div>
+      <div class="layer l4" data-speed="1.7"><img src="assets/work/burst-tea.webp" alt="" width="960" height="720"></div>
+      <div class="chip c1" data-speed="2.2"><span></span>New WhatsApp enquiry</div>
+      <div class="chip c2" data-speed="-1.4"><span></span>AI chat online 24/7</div>
     </div>
   </div>
+  <div class="scroll-cue" id="cue">Scroll<i></i></div>
 </section>
 
 <!-- MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <div class="track">
-    <span>Landing Pages</span><span>Shopee Setup</span><span>Lazada Setup</span><span>TikTok Shop</span><span>Listing SEO</span><span>Store Management</span><span>AI Commercial Video</span><span>Campaign Banners</span>
-    <span>Landing Pages</span><span>Shopee Setup</span><span>Lazada Setup</span><span>TikTok Shop</span><span>Listing SEO</span><span>Store Management</span><span>AI Commercial Video</span><span>Campaign Banners</span>
-  </div>
+<div class="ribbon" aria-hidden="true">
+  <div class="rrow r1"><span>Premium Websites</span><span>AI Website Chat</span><span>SiteGiant E-commerce</span><span>AI Product Videos</span><span>Premium Websites</span><span>AI Website Chat</span><span>SiteGiant E-commerce</span></div>
+  <div class="rrow r2"><span>Social Media</span><span>Campaign Banners</span><span>AI Automation</span><span>Shopee · Lazada · TikTok Shop</span><span>Social Media</span><span>Campaign Banners</span><span>AI Automation</span></div>
 </div>
 
-<!-- PAIN POINTS -->
-<section>
-  <div class="container center">
-    <h2>Business challenges we fix</h2>
-    <p class="lead">Most small businesses lose sales for the same few reasons. We solve them fast, without big agency prices.</p>
-    <div class="pains" style="text-align:left">
-      <div class="pain reveal left"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></div><h3>Customers can't find you online</h3><p>No website means no Google presence. We build a clean page that customers can find and trust.</p></div>
-      <div class="pain reveal up"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-eye"/></svg></div><h3>Shopee views, but no orders</h3><p>Weak titles and photos kill conversion. We rewrite listings with real search keywords in EN &amp; BM.</p></div>
-      <div class="pain reveal up"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg></div><h3>Too busy to run 3 marketplaces</h3><p>Shopee, Lazada and TikTok Shop each need attention. We manage campaigns, banners and listings for you.</p></div>
-      <div class="pain reveal right"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></div><h3>Ads spend with no results</h3><p>We set up and monitor your ads and report monthly, so you know where every ringgit goes.</p></div>
+<!-- PAIN POINTS: sticky scroll -->
+<section class="pain-sec" id="challenges">
+  <div class="container pain-grid">
+    <div class="pain-side">
+      <div class="pain-sticky">
+        <h2>Business challenges we fix</h2>
+        <p class="lead">Most small businesses lose sales for the same few reasons. We solve them fast, without big agency prices.</p>
+        <div class="pain-count"><b id="painNum">01</b><span>/ 04</span></div>
+        <div class="pain-rail"><i id="painRail"></i></div>
+      </div>
+    </div>
+    <div class="pain-list">
+      <div class="pain on"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></div><h3>Customers can't find you online</h3><p>No website means no Google presence. We build a premium page that customers can find, trust and contact on WhatsApp.</p><span class="fix">Premium Website · from RM499</span></div>
+      <div class="pain"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></div><h3>The same questions, all day on WhatsApp</h3><p>Prices, hours, location, availability. Our AI website chat answers in English, Malay and Chinese 24/7, then hands real buyers to you.</p><span class="fix">AI Smart Website · RM1,499/month</span></div>
+      <div class="pain"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg></div><h3>Too busy to run 3 marketplaces</h3><p>Updating stock on Shopee, Lazada and TikTok Shop one by one wastes hours. SiteGiant syncs products, stock and orders in one place.</p><span class="fix">SiteGiant Setup · RM2,499/year</span></div>
+      <div class="pain"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-eye"/></svg></div><h3>Views, but no orders</h3><p>Plain photos don't stop the scroll. We make campaign banners, AI product videos and weekly social posts that make shoppers buy.</p><span class="fix">Videos from RM200 · Social from RM999/month</span></div>
     </div>
   </div>
 </section>
@@ -631,17 +701,18 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   </div>
 </section>
 
-<!-- PROCESS -->
+<!-- PROCESS: pinned + scrubbed -->
 <section id="process" style="background:var(--bg2)">
   <div class="container">
     <div class="center">
       <h2>From chat to live in 7–10 days</h2>
     </div>
-    <div class="steps">
-      <div class="step reveal left"><h3>WhatsApp us</h3><p>Share your business, products and goals. We reply with a plan and quote.</p></div>
-      <div class="step reveal up"><h3>Send your content</h3><p>Logo, photos, prices and contact details. We'll guide you on what's needed.</p></div>
-      <div class="step reveal up"><h3>We design &amp; build</h3><p>Your page is designed for mobile first, with WhatsApp buttons in the right places.</p></div>
-      <div class="step reveal right"><h3>Review &amp; go live</h3><p>You request changes, we polish, and your site goes live on your own domain.</p></div>
+    <div class="steps" id="steps">
+      <div class="sline" aria-hidden="true"><i id="sline"></i></div>
+      <div class="step reveal up"><b class="sn">1</b><h3>WhatsApp us</h3><p>Share your business, products and goals. We reply with a plan and a written quotation within 1 working day.</p></div>
+      <div class="step reveal up"><b class="sn">2</b><h3>Send your content</h3><p>Logo, photos, prices and contact details. We'll guide you on what's needed.</p></div>
+      <div class="step reveal up"><b class="sn">3</b><h3>We design &amp; build</h3><p>Mobile first, with WhatsApp buttons in the right places. You see a preview before launch.</p></div>
+      <div class="step reveal up"><b class="sn">4</b><h3>Review &amp; go live</h3><p>2 revision rounds, then your site goes live on your own domain, with support after launch.</p></div>
     </div>
   </div>
 </section>
@@ -671,7 +742,7 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <section id="contact">
   <div class="container">
     <div class="cta">
-      <h2>Ready to get more customers online?</h2>
+      <h2 id="ctaH">Ready to get more customers online?</h2>
       <p>WhatsApp us today. Your new website can be live in 7–10 working days.</p>
       <a class="btn" href="/thank-you/?text=Hi%20Midzone%20Lifestyle%2C%20I%27d%20like%20to%20get%20a%20website" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp +60 14-655 1155</a>
       <div class="cta-alt">
@@ -695,6 +766,8 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5c.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 // Sticky header
 const hdr=document.querySelector('header');
@@ -703,7 +776,7 @@ document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>d
 document.getElementById('yr').textContent=new Date().getFullYear();
 
 // Typing effect
-const words=['landing pages','websites','Shopee stores','Lazada stores','TikTok Shops'];
+const words=['more customers','WhatsApp enquiries','Shopee orders','repeat buyers','5-star reviews'];
 const el=document.getElementById('typed');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!reduce){
@@ -755,6 +828,44 @@ function count(b){
       c.style.setProperty('--pp',((1-e)*50).toFixed(1)+'px');c.style.setProperty('--fr',((1-e)*28).toFixed(1)+'deg');});}
   const req=()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}};
   addEventListener('scroll',req,{passive:true});addEventListener('resize',req);frame();})();
+
+// ===== Redesign scroll effects =====
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Sticky pain points: active card + counter (scroll-triggered)
+(()=>{const cards=[...document.querySelectorAll('.pain-list .pain')],num=document.getElementById('painNum'),rail=document.getElementById('painRail');if(!cards.length)return;
+  const set=n=>{cards.forEach((c,i)=>c.classList.toggle('on',i===n));num.textContent='0'+(n+1);rail.style.transform='scaleX('+((n+1)/cards.length)+')'};
+  const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(cards.indexOf(e.target))}),{rootMargin:'-45% 0px -45% 0px'});
+  cards.forEach(c=>o.observe(c));})();
+if(window.gsap&&window.ScrollTrigger&&!RM){
+  gsap.registerPlugin(ScrollTrigger);
+  // Ribbon rows move opposite ways with the scroll (scroll-linked)
+  gsap.fromTo('.rrow.r1',{xPercent:0},{xPercent:-30,ease:'none',scrollTrigger:{trigger:'.ribbon',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.fromTo('.rrow.r2',{xPercent:-30},{xPercent:0,ease:'none',scrollTrigger:{trigger:'.ribbon',start:'top bottom',end:'bottom top',scrub:true}});
+  // CTA headline grows as it scrolls in (scrubbed)
+  gsap.fromTo('#ctaH',{scale:.75,opacity:.3},{scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:'#contact',start:'top bottom',end:'top 35%',scrub:true}});
+  const mm=gsap.matchMedia();
+  mm.add('(min-width:901px)',()=>{
+    // HERO pinned: project layers fan out, straighten and drift at different depths (parallax + scrub)
+    const ht=gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'+=80%',scrub:1,pin:true}});
+    gsap.utils.toArray('#stage [data-speed]').forEach(el=>{const sp=parseFloat(el.dataset.speed);
+      ht.to(el,{y:-sp*150,x:sp*18,rotate:0,scale:1+sp*.05,ease:'none'},0);});
+    ht.to('.hero-copy',{y:-80,opacity:.15,ease:'none'},0).to('#cue',{opacity:0,ease:'none',duration:.3},0)
+      .to('.hero .b1',{scale:1.5,ease:'none'},0).to('.hero .grid-bg',{scale:1.25,opacity:.4,ease:'none'},0);
+    // PROCESS pinned: the line draws across and lights each step (sticky + scrub)
+    const steps=gsap.utils.toArray('#steps .step');document.getElementById('steps').classList.add('pinfx');
+    steps.forEach(s=>s.classList.remove('reveal','up'));
+    ScrollTrigger.create({trigger:'#process',start:'top top',end:'+=120%',pin:true,scrub:true,
+      onUpdate:self=>{const p=self.progress;document.getElementById('sline').parentNode.style.setProperty('--sl',p.toFixed(3));
+        steps.forEach((s,i)=>s.classList.toggle('lit',p>=i/steps.length+.02||(i===0&&p>0)));},
+      onLeaveBack:()=>steps.forEach(s=>s.classList.remove('lit'))});
+    return ()=>{document.getElementById('steps').classList.remove('pinfx')};
+  });
+  mm.add('(max-width:900px)',()=>{
+    gsap.utils.toArray('#stage [data-speed]').forEach(el=>{const sp=parseFloat(el.dataset.speed);
+      gsap.to(el,{y:-sp*60,rotate:0,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});});
+  });
+  addEventListener('load',()=>ScrollTrigger.refresh());
+}
 const io=new IntersectionObserver(entries=>{
   entries.forEach(e=>{
     if(!e.isIntersecting)return;
