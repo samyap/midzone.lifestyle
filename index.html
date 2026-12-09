@@ -158,6 +158,15 @@ header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-c
 
 /* Showcase */
 .work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px}
+/* scroll-linked showcase (only when JS + motion allowed) */
+.work-bar{width:min(320px,60%);height:3px;margin:22px auto 0;border-radius:3px;background:var(--line);overflow:hidden}
+.work-bar i{display:block;height:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--wp,0))}
+.scrubbing .fill-text{background:linear-gradient(90deg,var(--text) var(--fill,0%),rgba(255,255,255,.18) var(--fill,0%));-webkit-background-clip:text;background-clip:text;color:transparent}
+.work-grid.scrub{perspective:1400px}
+.work-grid.scrub .work{opacity:var(--op,1);transform:translate3d(0,var(--sy,0px),0) rotateX(var(--rx,0deg)) scale(var(--sc,1));transform-origin:50% 100%;transition:border-color 200ms ease;will-change:transform,opacity}
+.work-grid.scrub .work .burst{transform:translateY(var(--py,0%)) scale(var(--ps,1.12));transition:none;will-change:transform}
+.work-grid.scrub .work .pop{transform:translateX(-50%) translateY(var(--pp,0px))}
+.work-grid.scrub .work .frame{transform:perspective(800px) rotateX(var(--fr,0deg))}
 .work{position:relative;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;transition:transform 220ms var(--ease-out),border-color 200ms ease;-webkit-tap-highlight-color:transparent}
 .work::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 24px 50px -24px rgba(0,224,95,.45);opacity:0;transition:opacity 220ms ease;pointer-events:none}
 .work:active{transform:scale(.98)}
@@ -180,6 +189,8 @@ header.scrolled{background:rgba(11,15,26,.8);backdrop-filter:blur(14px);border-c
 @media (hover:hover) and (pointer:fine){
   .work:hover{transform:translateY(-4px);border-color:rgba(0,224,95,.6)}.work:hover::after{opacity:1}
   .work:hover .burst{transform:scale(1.05)}
+  .work-grid.scrub .work:hover{transform:translate3d(0,calc(var(--sy,0px) - 4px),0) rotateX(var(--rx,0deg)) scale(var(--sc,1))}
+  .work-grid.scrub .work:hover .burst{transform:translateY(var(--py,0%)) scale(calc(var(--ps,1.12) + .05))}
   .work:hover .pop{transform:translateX(-50%) translateY(-8px) scale(1.04)}
   .work:hover .frame{transform:perspective(800px) rotateX(13deg) scale(.97)}
   .work:hover .shot{filter:brightness(.6) saturate(.85)}
@@ -456,10 +467,11 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <section id="work" style="background:var(--bg2)">
   <div class="container">
     <div class="center">
-      <h2>Our latest projects</h2>
+      <h2 class="fill-text" id="workTitle">Our latest projects</h2>
       <p class="lead">Real pages built for real Malaysian small businesses.</p>
+      <div class="work-bar" aria-hidden="true"><i id="workBar"></i></div>
     </div>
-    <div class="work-grid">
+    <div class="work-grid" id="workGrid">
       <a class="work reveal zoom" href="https://kangarooshoes.com.my" target="_blank" rel="noopener">
         <div class="thumb burst-wrap"><span class="tag">E-Commerce</span><img class="burst" src="assets/work/burst-kangaroo.webp" alt="Kangaroo shoe store website with a leather boot bursting out of the page" loading="lazy" width="960" height="720"></div>
         <div class="body"><h3>E-Commerce Store &amp; Corporate Website</h3><p>Online store and brand site for a footwear company.</p><span class="go">Visit Now</span></div></a>
@@ -724,6 +736,23 @@ function count(b){
   const bs=[...sec.querySelectorAll('.ptabs button')],gs=[...sec.querySelectorAll('.pgroup')];
   const show=k=>{bs.forEach(b=>{const on=b.dataset.tab===k;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});gs.forEach(g=>{const on=g.dataset.cat===k;g.classList.toggle('on',on);if(on)g.querySelectorAll('.reveal').forEach(r=>r.classList.add('in'))})};
   bs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));})();
+// Showcase: scroll-linked / scrubbed animation (moves with the scroll, both directions)
+(()=>{const grid=document.getElementById('workGrid');if(!grid||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const cards=[...grid.querySelectorAll('.work')],title=document.getElementById('workTitle'),bar=document.getElementById('workBar').parentNode,sec=document.getElementById('work');
+  cards.forEach(c=>c.classList.remove('reveal','zoom'));grid.classList.add('scrub');sec.classList.add('scrubbing');
+  const cl=v=>Math.max(0,Math.min(1,v)),ease=t=>1-Math.pow(1-t,3);let ticking=false;
+  function frame(){ticking=false;const vh=innerHeight,cols=getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+    const st=sec.getBoundingClientRect();
+    title.style.setProperty('--fill',(cl((vh*.92-st.top)/(vh*.5))*100).toFixed(1)+'%');
+    bar.style.setProperty('--wp',cl((vh*.6-st.top)/(st.height-vh*.2)).toFixed(3));
+    cards.forEach((c,i)=>{const r=c.getBoundingClientRect(),lag=(i%cols)*vh*.06,start=vh+lag,end=vh*.58+lag;
+      const e=ease(cl((start-r.top)/(start-end))),q=cl((r.top+r.height/2)/vh);
+      c.style.setProperty('--op',(.12+.88*e).toFixed(3));c.style.setProperty('--sy',((1-e)*110).toFixed(1)+'px');
+      c.style.setProperty('--rx',((1-e)*26).toFixed(2)+'deg');c.style.setProperty('--sc',(.86+.14*e).toFixed(3));
+      c.style.setProperty('--py',((q-.5)*-12).toFixed(2)+'%');c.style.setProperty('--ps',(1.24-.12*e).toFixed(3));
+      c.style.setProperty('--pp',((1-e)*50).toFixed(1)+'px');c.style.setProperty('--fr',((1-e)*28).toFixed(1)+'deg');});}
+  const req=()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}};
+  addEventListener('scroll',req,{passive:true});addEventListener('resize',req);frame();})();
 const io=new IntersectionObserver(entries=>{
   entries.forEach(e=>{
     if(!e.isIntersecting)return;
