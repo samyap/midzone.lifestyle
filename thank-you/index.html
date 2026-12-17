@@ -30,12 +30,12 @@ a.btn{display:inline-block;background:#25d366;color:#fff;font-weight:700;padding
   <img src="/assets/logo-dark.png" alt="Midzone Lifestyle">
   <div class="spin"></div>
   <h1>Thank you! Opening WhatsApp…</h1>
-  <p>We'll reply as soon as possible. 谢谢！正在打开 WhatsApp…</p>
-  <a class="btn" id="go" href="https://wa.me/60146551155">Open WhatsApp now</a>
+  <p>Sera, our AI assistant, will reply right away. 谢谢！正在打开 WhatsApp，Sera 会马上回复你。</p>
+  <a class="btn" id="go" href="https://wa.me/601137500551">Open WhatsApp now</a>
 </main>
 <script>
-var t=new URLSearchParams(location.search).get('text')||"Hi Midzone Lifestyle, I'm interested in your service";
-var url='https://wa.me/60146551155?text='+encodeURIComponent(t);
+var t=new URLSearchParams(location.search).get('text')||"Hi Sera, I'm interested in your service";
+var url='https://wa.me/601137500551?text='+encodeURIComponent(t);
 document.getElementById('go').href=url;
 setTimeout(function(){location.replace(url)},1500);
 </script>

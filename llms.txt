@@ -1,33 +1,37 @@
 # Midzone Lifestyle
 
-> Midzone Lifestyle (https://midzone.lifestyle/) is a website design and e-commerce service brand of MIDZONE ONLINE STORE, based in Cheras, Kuala Lumpur, Malaysia. It builds fast, mobile-friendly landing pages and websites for small businesses, and sets up and manages Shopee, Lazada and TikTok Shop stores.
+> Midzone Lifestyle (https://midzone.lifestyle/) is a website design and e-commerce service brand of MIDZONE ONLINE STORE, based in Cheras, Kuala Lumpur, Malaysia. It builds fast, mobile-friendly websites, AI chat and automation for small businesses, sets up SiteGiant e-commerce for Shopee, Lazada and TikTok Shop, and manages social media and Google / Meta ads. Prices are in MYR; not registered for SST.
 
 ## Services and prices (MYR)
 
 Websites
 - Premium Website: RM499 one-time (launch offer for the first 10 clients; normal price RM1,499). Animated one-page website with scroll effects, up to 8 sections, WhatsApp button, 1 extra language (English, Malay or Chinese), Google Business Profile setup, basic SEO, free hosting and SSL. 7–10 working days, 2 revision rounds.
 - Custom Domain: from RM150 per year, depending on the domain.
-- Website Care Plan: RM899 per month (minimum 3 months). Up to 4 content updates or 1 new section a month, checks, backup, priority support.
+- Content Update / Design Change: RM99 per update after the free first month. Text, prices, hours, photos, products, banners, or a refreshed section, done within 3 working days.
 - Google Marketing Setup (website add-on): RM299 one-time. Google Search Console, Google Tag Manager, Google Analytics 4 with WhatsApp-click tracking, Google Ads account with conversion tracking and 1 search campaign. Ad spend paid by the client.
 
 AI & Automation (monthly, minimum 3 months)
-- AI Smart Website: RM1,499 per month. Website care plus a 24-hour AI chat (English, Malay, Chinese) that answers from the business's own information and hands enquiries to WhatsApp, booking or order form. Up to 2,000 chats a month.
-- AI Pro: RM1,999 per month. AI Smart Website plus 2 AI tools (receipt scanner, name card scanner, business back office, AI office assistant).
-- AI Automation Partner: RM2,999 per month. AI Pro plus one custom AI workflow (orders, stock, production or reports) and monthly improvements.
+- AI Smart Website: RM1,499 per month. A 24-hour AI chat (English, Malay, Chinese) that answers from the business's own information and hands enquiries to WhatsApp, plus AI virtual try-on, AI booking, spam protection, monthly report, upkeep and up to 4 content updates a month. Up to 2,000 chats a month.
+- AI Pro: RM1,999 per month. AI Smart Website plus 2 AI tools (receipt scanner, name card scanner, business back office, AI office assistant) and 1-hour staff training.
+- AI Automation Partner: RM2,999 per month. AI Pro plus one custom AI workflow (orders, stock, production or reports), up to 6 hours of improvements a month and a monthly review meeting.
 
 E-commerce & Social Media
-- SiteGiant E-commerce Setup: RM2,499 per year. Online store with payment gateway, Shopee, Lazada and TikTok Shop connected with product, stock and order sync, up to 50 products. SiteGiant subscription and transaction fees paid by the client.
+- SiteGiant E-commerce Setup: RM4,998 paid at setup for the first 2 years, then RM2,499 per year from year 3. Includes the SiteGiant ERP Value Plus + SiteGiant App plan: own online store with payment gateway, Shopee, Lazada, TikTok Shop and other channels (up to 7) with product, stock and order sync, POS, up to 50 products uploaded, 2-hour training and 12 months WhatsApp support. Payment gateway and marketplace fees paid by the client.
 - Campaign Banner Set: RM150 per set of 5 designs.
 - AI Commercial Video: RM200 per 15-second video.
 - Social Media Management: RM999 per month, 12 Facebook and Instagram posts.
 - Social Media Management Plus: RM1,499 per month, 20 posts and 4 AI short videos.
+
+Advertising
+- Google Ads Management (Search, Maps, YouTube): fee is 10% of each ad top-up (top up RM1,000: RM100 fee, RM900 to ads). No guaranteed results.
+- Meta Ads Management (Facebook and Instagram): fee is 10% of each ad top-up. No guaranteed results.
 
 Other
 - On-site Visit: RM100 per visit, up to 2 hours, Klang Valley.
 
 ## Contact
 
-- WhatsApp / phone: +60 14-655 1155 (https://wa.me/60146551155)
+- WhatsApp: Sera, Midzone's AI assistant, +60 11-3750 0551 (https://wa.me/601137500551). Send your shop name to get a free sample website within minutes; Sera answers in English, Malay and Chinese from the official price list and passes you to Sam to buy or meet.
 - Email: sam@midzone.lifestyle
 - Google Business Profile: https://www.google.com/maps/place/Midzone.Lifestyle/@4.186514,109.1677,6z/data=!3m1!4b1!4m6!3m5!1s0x8c5c7b2bc112aeff:0x679117eb899cb3b!8m2!3d4.186514!4d109.1677!16s%2Fg%2F11_0srwb08
 - Registered company: MIDZONE ONLINE STORE (SSM 201403274639 (002376560-U))
